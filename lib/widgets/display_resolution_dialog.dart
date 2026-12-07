@@ -13,7 +13,7 @@ class DisplayResolutionDialog extends StatefulWidget {
       {VoidCallback? onApplied}) async {
     return showDialog(
       context: context,
-      barrierColor: Colors.black.withOpacity(0.55),
+      barrierColor: Colors.black.withValues(alpha: 0.55),
       builder: (ctx) => DisplayResolutionDialog(onApplied: onApplied),
     );
   }
@@ -106,7 +106,7 @@ class _DisplayResolutionDialogState extends State<DisplayResolutionDialog> {
               constraints: const BoxConstraints(maxHeight: 520, maxWidth: 500),
               padding: const EdgeInsets.all(20),
               decoration: BoxDecoration(
-                color: const Color(0xFF131722).withOpacity(0.96),
+                color: const Color(0xFF131722).withValues(alpha: 0.96),
                 borderRadius: BorderRadius.circular(20),
                 border: Border.all(
                   color: const Color(0xFF2B384E),
@@ -114,7 +114,7 @@ class _DisplayResolutionDialogState extends State<DisplayResolutionDialog> {
                 ),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.6),
+                    color: Colors.black.withValues(alpha: 0.6),
                     blurRadius: 36,
                     offset: const Offset(0, 12),
                   ),

@@ -84,13 +84,13 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
             ),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
             decoration: BoxDecoration(
-              color: const Color(0xFF13151A).withOpacity(0.93),
+              color: const Color(0xFF13151A).withValues(alpha: 0.93),
               borderRadius: BorderRadius.circular(28),
               border:
-                  Border.all(color: Colors.white.withOpacity(0.08), width: 1.0),
+                  Border.all(color: Colors.white.withValues(alpha: 0.08), width: 1.0),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withOpacity(0.65),
+                  color: Colors.black.withValues(alpha: 0.65),
                   blurRadius: 36,
                   offset: const Offset(0, 14),
                 ),
@@ -372,7 +372,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
       decoration: BoxDecoration(
         color: const Color(0xFF1E2127),
         borderRadius: BorderRadius.circular(15),
-        border: Border.all(color: Colors.white.withOpacity(0.07)),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.07)),
       ),
       child: Row(
         mainAxisSize: MainAxisSize.min,
@@ -406,7 +406,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
         decoration: BoxDecoration(
           color: const Color(0xFF1E2127),
           shape: BoxShape.circle,
-          border: Border.all(color: Colors.white.withOpacity(0.07)),
+          border: Border.all(color: Colors.white.withValues(alpha: 0.07)),
         ),
         child: Material(
           color: Colors.transparent,
@@ -441,16 +441,16 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
             color: isActive
-                ? const Color(0xFFD3E3FD).withOpacity(0.5)
-                : Colors.white.withOpacity(0.06),
+                ? const Color(0xFFD3E3FD).withValues(alpha: 0.5)
+                : Colors.white.withValues(alpha: 0.06),
             width: 1,
           ),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(20),
           hoverColor: isActive
-              ? Colors.white.withOpacity(0.12)
-              : Colors.white.withOpacity(0.04),
+              ? Colors.white.withValues(alpha: 0.12)
+              : Colors.white.withValues(alpha: 0.04),
           onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 11, vertical: 7),
@@ -461,7 +461,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                   height: 34,
                   decoration: BoxDecoration(
                     color: isActive
-                        ? const Color(0xFF00325B).withOpacity(0.12)
+                        ? const Color(0xFF00325B).withValues(alpha: 0.12)
                         : const Color(0xFF2B2E37),
                     shape: BoxShape.circle,
                   ),
@@ -497,7 +497,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                         subtitle,
                         style: TextStyle(
                           color: isActive
-                              ? const Color(0xFF041E49).withOpacity(0.8)
+                              ? const Color(0xFF041E49).withValues(alpha: 0.8)
                               : const Color(0xFF94A3B8),
                           fontSize: 10,
                           fontWeight: FontWeight.w500,
@@ -512,7 +512,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                   Icons.chevron_right_rounded,
                   size: 16,
                   color: isActive
-                      ? const Color(0xFF00325B).withOpacity(0.6)
+                      ? const Color(0xFF00325B).withValues(alpha: 0.6)
                       : Colors.white38,
                 ),
               ],
@@ -540,16 +540,16 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
           borderRadius: BorderRadius.circular(18),
           border: Border.all(
             color: isActive
-                ? const Color(0xFFD3E3FD).withOpacity(0.5)
-                : Colors.white.withOpacity(0.06),
+                ? const Color(0xFFD3E3FD).withValues(alpha: 0.5)
+                : Colors.white.withValues(alpha: 0.06),
             width: 1,
           ),
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(18),
           hoverColor: isActive
-              ? Colors.white.withOpacity(0.12)
-              : Colors.white.withOpacity(0.04),
+              ? Colors.white.withValues(alpha: 0.12)
+              : Colors.white.withValues(alpha: 0.04),
           onTap: onTap,
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
@@ -560,7 +560,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                   height: 30,
                   decoration: BoxDecoration(
                     color: isActive
-                        ? const Color(0xFF00325B).withOpacity(0.12)
+                        ? const Color(0xFF00325B).withValues(alpha: 0.12)
                         : const Color(0xFF2B2E37),
                     shape: BoxShape.circle,
                   ),
@@ -596,7 +596,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                         subtitle,
                         style: TextStyle(
                           color: isActive
-                              ? const Color(0xFF041E49).withOpacity(0.8)
+                              ? const Color(0xFF041E49).withValues(alpha: 0.8)
                               : const Color(0xFF94A3B8),
                           fontSize: 9.5,
                           fontWeight: FontWeight.w500,
@@ -621,7 +621,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
       decoration: BoxDecoration(
         color: const Color(0xFF1A1C22),
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: Colors.white.withOpacity(0.06)),
+        border: Border.all(color: Colors.white.withValues(alpha: 0.06)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -678,7 +678,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                   borderRadius: BorderRadius.circular(12),
                   boxShadow: [
                     BoxShadow(
-                      color: const Color(0xFF38BDF8).withOpacity(0.25),
+                      color: const Color(0xFF38BDF8).withValues(alpha: 0.25),
                       blurRadius: 6,
                       offset: const Offset(0, 2),
                     ),
@@ -777,7 +777,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                 shape: const CircleBorder(),
                 child: InkWell(
                   customBorder: const CircleBorder(),
-                  hoverColor: Colors.white.withOpacity(0.08),
+                  hoverColor: Colors.white.withValues(alpha: 0.08),
                   onTap: () => _adb.mediaPrevious(),
                   child: const Padding(
                     padding: EdgeInsets.all(6.0),
@@ -796,7 +796,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                 borderRadius: BorderRadius.circular(14),
                 child: InkWell(
                   borderRadius: BorderRadius.circular(14),
-                  hoverColor: Colors.white.withOpacity(0.15),
+                  hoverColor: Colors.white.withValues(alpha: 0.15),
                   onTap: () async {
                     await _adb.mediaPlayPause();
                     setState(() {});
@@ -821,7 +821,7 @@ class _QuickSettingsPanelState extends State<QuickSettingsPanel> {
                 shape: const CircleBorder(),
                 child: InkWell(
                   customBorder: const CircleBorder(),
-                  hoverColor: Colors.white.withOpacity(0.08),
+                  hoverColor: Colors.white.withValues(alpha: 0.08),
                   onTap: () => _adb.mediaNext(),
                   child: const Padding(
                     padding: EdgeInsets.all(6.0),
@@ -921,7 +921,7 @@ class _Android16CapsuleSlider extends StatelessWidget {
               decoration: BoxDecoration(
                 color: const Color(0xFF1E2127),
                 borderRadius: BorderRadius.circular(22),
-                border: Border.all(color: Colors.white.withOpacity(0.06)),
+                border: Border.all(color: Colors.white.withValues(alpha: 0.06)),
               ),
               child: Stack(
                 children: [

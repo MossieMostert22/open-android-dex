@@ -41,7 +41,7 @@ class AppIconWidget extends StatelessWidget {
           boxShadow: showShadow
               ? [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.35),
+                    color: Colors.black.withValues(alpha: 0.35),
                     blurRadius: size * 0.2,
                     offset: Offset(0, size * 0.08),
                   ),
@@ -78,7 +78,7 @@ class AppIconWidget extends StatelessWidget {
         boxShadow: showShadow
             ? [
                 BoxShadow(
-                  color: app.gradientColors.first.withOpacity(0.35),
+                  color: app.gradientColors.first.withValues(alpha: 0.35),
                   blurRadius: size * 0.2,
                   offset: Offset(0, size * 0.08),
                 ),

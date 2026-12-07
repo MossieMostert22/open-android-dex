@@ -528,7 +528,7 @@ class _EmbeddedStreamViewportState extends State<EmbeddedStreamViewport> {
                           end: Alignment.bottomCenter,
                           colors: [
                             const Color(0xFF0F172A),
-                            win.app.gradientColors.first.withOpacity(0.15),
+                            win.app.gradientColors.first.withValues(alpha: 0.15),
                             const Color(0xFF080C14),
                           ],
                         ),
@@ -582,7 +582,7 @@ class _EmbeddedStreamViewportState extends State<EmbeddedStreamViewport> {
                             Text(
                               'Connecting live screen engine...',
                               style: TextStyle(
-                                color: Colors.white.withOpacity(0.4),
+                                color: Colors.white.withValues(alpha: 0.4),
                                 fontSize: 10,
                               ),
                             ),

@@ -317,7 +317,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
           border: Border.all(color: const Color(0xFF334155), width: 1.2),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.65),
+              color: Colors.black.withValues(alpha: 0.65),
               blurRadius: 28,
               offset: const Offset(0, 8),
             ),
@@ -335,10 +335,10 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
                   Container(
                     padding: const EdgeInsets.all(7),
                     decoration: BoxDecoration(
-                      color: const Color(0xFF2563EB).withOpacity(0.2),
+                      color: const Color(0xFF2563EB).withValues(alpha: 0.2),
                       borderRadius: BorderRadius.circular(8),
                       border: Border.all(
-                          color: const Color(0xFF3B82F6).withOpacity(0.4)),
+                          color: const Color(0xFF3B82F6).withValues(alpha: 0.4)),
                     ),
                     child: const Icon(Icons.settings_input_antenna_rounded,
                         size: 20, color: Color(0xFF60A5FA)),
@@ -532,7 +532,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
             Container(
               padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
-                color: const Color(0xFF064E3B).withOpacity(0.35),
+                color: const Color(0xFF064E3B).withValues(alpha: 0.35),
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: const Color(0xFF059669)),
               ),
@@ -542,7 +542,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
                     padding: const EdgeInsets.all(10),
                     decoration: BoxDecoration(
                       shape: BoxShape.circle,
-                      color: const Color(0xFF059669).withOpacity(0.3),
+                      color: const Color(0xFF059669).withValues(alpha: 0.3),
                     ),
                     child: const Icon(Icons.check_circle_rounded,
                         size: 28, color: Color(0xFF34D399)),
@@ -609,7 +609,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
               ),
               style: OutlinedButton.styleFrom(
                 side: const BorderSide(color: Color(0xFFD97706)),
-                backgroundColor: const Color(0xFF78350F).withOpacity(0.2),
+                backgroundColor: const Color(0xFF78350F).withValues(alpha: 0.2),
                 padding: const EdgeInsets.symmetric(vertical: 13),
                 shape: RoundedRectangleBorder(
                     borderRadius: BorderRadius.circular(10)),
@@ -619,7 +619,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
             Container(
               padding: const EdgeInsets.all(22),
               decoration: BoxDecoration(
-                color: const Color(0xFF1E293B).withOpacity(0.6),
+                color: const Color(0xFF1E293B).withValues(alpha: 0.6),
                 borderRadius: BorderRadius.circular(12),
                 border: Border.all(color: const Color(0xFF334155)),
               ),
@@ -696,7 +696,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
               padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
               margin: const EdgeInsets.only(bottom: 14),
               decoration: BoxDecoration(
-                color: const Color(0xFF065F46).withOpacity(0.35),
+                color: const Color(0xFF065F46).withValues(alpha: 0.35),
                 borderRadius: BorderRadius.circular(10),
                 border: Border.all(color: const Color(0xFF10B981)),
               ),
@@ -705,7 +705,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
                   Container(
                     padding: const EdgeInsets.all(7),
                     decoration: BoxDecoration(
-                      color: const Color(0xFF10B981).withOpacity(0.2),
+                      color: const Color(0xFF10B981).withValues(alpha: 0.2),
                       shape: BoxShape.circle,
                     ),
                     child: const Icon(Icons.wifi_rounded,
@@ -760,7 +760,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
               color: const Color(0xFF131E33),
               borderRadius: BorderRadius.circular(12),
               border:
-                  Border.all(color: const Color(0xFF2563EB).withOpacity(0.4)),
+                  Border.all(color: const Color(0xFF2563EB).withValues(alpha: 0.4)),
             ),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.center,
@@ -819,11 +819,11 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 6, vertical: 2),
                             decoration: BoxDecoration(
-                              color: const Color(0xFF0369A1).withOpacity(0.3),
+                              color: const Color(0xFF0369A1).withValues(alpha: 0.3),
                               borderRadius: BorderRadius.circular(4),
                               border: Border.all(
                                   color:
-                                      const Color(0xFF0284C7).withOpacity(0.5)),
+                                      const Color(0xFF0284C7).withValues(alpha: 0.5)),
                             ),
                             child: const Text('Android 11-16',
                                 style: TextStyle(
@@ -968,7 +968,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
             Container(
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFF1E293B).withOpacity(0.6),
+                color: const Color(0xFF1E293B).withValues(alpha: 0.6),
                 borderRadius: BorderRadius.circular(8),
                 border: Border.all(color: const Color(0xFF334155)),
               ),
@@ -1039,7 +1039,7 @@ class _ConnectionModeDialogState extends State<ConnectionModeDialog>
           margin: const EdgeInsets.only(top: 1, right: 6),
           alignment: Alignment.center,
           decoration: BoxDecoration(
-            color: const Color(0xFF2563EB).withOpacity(0.3),
+            color: const Color(0xFF2563EB).withValues(alpha: 0.3),
             shape: BoxShape.circle,
             border: Border.all(color: const Color(0xFF3B82F6), width: 0.8),
           ),

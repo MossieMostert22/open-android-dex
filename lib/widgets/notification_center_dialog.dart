@@ -39,12 +39,12 @@ class _NotificationCenterDialogState extends State<NotificationCenterDialog> {
         constraints: const BoxConstraints(maxHeight: 460),
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: const Color(0xFF0F172A).withOpacity(0.96),
+          color: const Color(0xFF0F172A).withValues(alpha: 0.96),
           borderRadius: BorderRadius.circular(16),
           border: Border.all(color: const Color(0xFF334155), width: 1.2),
           boxShadow: [
             BoxShadow(
-              color: Colors.black.withOpacity(0.6),
+              color: Colors.black.withValues(alpha: 0.6),
               blurRadius: 24,
               offset: const Offset(0, 8),
             ),
@@ -78,7 +78,7 @@ class _NotificationCenterDialogState extends State<NotificationCenterDialog> {
                         color: const Color(0xFF1E293B),
                         borderRadius: BorderRadius.circular(10),
                         border: Border.all(
-                            color: const Color(0xFF3B82F6).withOpacity(0.4)),
+                            color: const Color(0xFF3B82F6).withValues(alpha: 0.4)),
                       ),
                       child: Text(
                         '${notifs.length}',
@@ -132,7 +132,7 @@ class _NotificationCenterDialogState extends State<NotificationCenterDialog> {
                   child: Column(
                     children: [
                       Icon(Icons.notifications_off_outlined,
-                          size: 40, color: Colors.grey.withOpacity(0.5)),
+                          size: 40, color: Colors.grey.withValues(alpha: 0.5)),
                       const SizedBox(height: 12),
                       const Text(
                         'No new notifications',

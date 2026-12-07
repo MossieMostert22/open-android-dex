@@ -121,12 +121,12 @@ class _DesktopTaskbarState extends State<DesktopTaskbar> {
           height: 52,
           padding: const EdgeInsets.symmetric(horizontal: 8),
           decoration: BoxDecoration(
-            color: const Color(0xFF0F131D).withOpacity(0.92),
+            color: const Color(0xFF0F131D).withValues(alpha: 0.92),
             border: const Border(
                 top: BorderSide(color: Color(0xFF232D3F), width: 1)),
             boxShadow: [
               BoxShadow(
-                color: Colors.black.withOpacity(0.4),
+                color: Colors.black.withValues(alpha: 0.4),
                 blurRadius: 16,
                 offset: const Offset(0, -4),
               ),
@@ -527,13 +527,13 @@ class _DesktopTaskbarState extends State<DesktopTaskbar> {
               width: 230,
               padding: const EdgeInsets.all(10),
               decoration: BoxDecoration(
-                color: const Color(0xFF1F1F1F).withOpacity(0.95),
+                color: const Color(0xFF1F1F1F).withValues(alpha: 0.95),
                 borderRadius: BorderRadius.circular(9),
                 border: Border.all(
-                    color: Colors.white.withOpacity(0.14), width: 1.0),
+                    color: Colors.white.withValues(alpha: 0.14), width: 1.0),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.55),
+                    color: Colors.black.withValues(alpha: 0.55),
                     blurRadius: 24,
                     offset: const Offset(0, 10),
                   ),
@@ -590,7 +590,7 @@ class _DesktopTaskbarState extends State<DesktopTaskbar> {
                         color: const Color(0xFF141414),
                         borderRadius: BorderRadius.circular(6),
                         border:
-                            Border.all(color: Colors.white.withOpacity(0.08)),
+                            Border.all(color: Colors.white.withValues(alpha: 0.08)),
                       ),
                       child: Stack(
                         alignment: Alignment.center,
@@ -711,7 +711,7 @@ class _DesktopTaskbarState extends State<DesktopTaskbar> {
         child: InkWell(
           onTap: onTap,
           borderRadius: BorderRadius.circular(4),
-          hoverColor: Colors.white.withOpacity(0.1),
+          hoverColor: Colors.white.withValues(alpha: 0.1),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
             child: Icon(icon, size: 14, color: Colors.white70),
@@ -791,16 +791,16 @@ class _Windows11TaskbarItemState extends State<_Windows11TaskbarItem> {
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
               decoration: BoxDecoration(
                 color: isActive
-                    ? Colors.white.withOpacity(0.12)
+                    ? Colors.white.withValues(alpha: 0.12)
                     : (_isHovered
-                        ? Colors.white.withOpacity(0.08)
+                        ? Colors.white.withValues(alpha: 0.08)
                         : Colors.transparent),
                 borderRadius: BorderRadius.circular(6),
                 border: Border.all(
                   color: isActive
-                      ? Colors.white.withOpacity(0.14)
+                      ? Colors.white.withValues(alpha: 0.14)
                       : (_isHovered
-                          ? Colors.white.withOpacity(0.06)
+                          ? Colors.white.withValues(alpha: 0.06)
                           : Colors.transparent),
                   width: 0.8,
                 ),
@@ -857,7 +857,7 @@ class _Windows11TaskbarItemState extends State<_Windows11TaskbarItem> {
                             ? [
                                 BoxShadow(
                                   color:
-                                      const Color(0xFF60CDFF).withOpacity(0.7),
+                                      const Color(0xFF60CDFF).withValues(alpha: 0.7),
                                   blurRadius: 4,
                                 ),
                               ]

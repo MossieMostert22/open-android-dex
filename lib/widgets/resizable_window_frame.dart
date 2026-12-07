@@ -44,15 +44,15 @@ class _ResizableWindowFrameState extends State<ResizableWindowFrame> {
                 win.isMaximized ? BorderRadius.zero : BorderRadius.circular(10),
             border: Border.all(
               color: isActive
-                  ? const Color(0xFF60CDFF).withOpacity(0.45)
-                  : const Color(0xFF333333).withOpacity(0.6),
+                  ? const Color(0xFF60CDFF).withValues(alpha: 0.45)
+                  : const Color(0xFF333333).withValues(alpha: 0.6),
               width: isActive ? 1.2 : 0.8,
             ),
             boxShadow: win.isMaximized
                 ? null
                 : [
                     BoxShadow(
-                      color: Colors.black.withOpacity(isActive ? 0.55 : 0.3),
+                      color: Colors.black.withValues(alpha: isActive ? 0.55 : 0.3),
                       blurRadius: isActive ? 28 : 14,
                       offset: const Offset(0, 8),
                     ),

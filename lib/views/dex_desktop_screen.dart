@@ -218,8 +218,8 @@ class _DexDesktopScreenState extends State<DexDesktopScreen> {
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                   colors: [
-                    Colors.black.withOpacity(0.15),
-                    Colors.black.withOpacity(0.35),
+                    Colors.black.withValues(alpha: 0.15),
+                    Colors.black.withValues(alpha: 0.35),
                   ],
                 ),
               ),
@@ -274,7 +274,7 @@ class _DexDesktopScreenState extends State<DexDesktopScreen> {
                   padding:
                       const EdgeInsets.symmetric(horizontal: 14, vertical: 7),
                   decoration: BoxDecoration(
-                    color: const Color(0xFF111827).withOpacity(0.85),
+                    color: const Color(0xFF111827).withValues(alpha: 0.85),
                     borderRadius: BorderRadius.circular(24),
                     border: Border.all(
                       color: _adb.isWireless
@@ -286,7 +286,7 @@ class _DexDesktopScreenState extends State<DexDesktopScreen> {
                     ),
                     boxShadow: [
                       BoxShadow(
-                          color: Colors.black.withOpacity(0.4),
+                          color: Colors.black.withValues(alpha: 0.4),
                           blurRadius: 12,
                           offset: const Offset(0, 4)),
                     ],
@@ -397,7 +397,7 @@ class _DexDesktopScreenState extends State<DexDesktopScreen> {
         child: InkWell(
           onTap: () => _windowManager.openApp(app, desktopSize),
           borderRadius: BorderRadius.circular(12),
-          hoverColor: Colors.white.withOpacity(0.12),
+          hoverColor: Colors.white.withValues(alpha: 0.12),
           child: Padding(
             padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
             child: Column(

@@ -91,7 +91,7 @@ class _AppDrawerDialogState extends State<AppDrawerDialog> {
       onTap: widget.onClose,
       behavior: HitTestBehavior.opaque,
       child: Container(
-        color: Colors.black.withOpacity(0.4),
+        color: Colors.black.withValues(alpha: 0.4),
         alignment: Alignment.bottomLeft,
         padding: const EdgeInsets.only(left: 16, bottom: 60),
         child: GestureDetector(
@@ -100,12 +100,12 @@ class _AppDrawerDialogState extends State<AppDrawerDialog> {
             width: 580,
             height: 520,
             decoration: BoxDecoration(
-              color: const Color(0xFF131824).withOpacity(0.96),
+              color: const Color(0xFF131824).withValues(alpha: 0.96),
               borderRadius: BorderRadius.circular(16),
               border: Border.all(color: const Color(0xFF2A364F), width: 1.2),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withOpacity(0.6),
+                  color: Colors.black.withValues(alpha: 0.6),
                   blurRadius: 32,
                   offset: const Offset(0, 12),
                 ),
@@ -206,7 +206,7 @@ class _AppDrawerDialogState extends State<AppDrawerDialog> {
                               decoration: BoxDecoration(
                                 color: _hideSystemApps
                                     ? const Color(0xFF1E293B)
-                                    : const Color(0xFF2563EB).withOpacity(0.25),
+                                    : const Color(0xFF2563EB).withValues(alpha: 0.25),
                                 borderRadius: BorderRadius.circular(16),
                                 border: Border.all(
                                   color: _hideSystemApps
@@ -305,7 +305,7 @@ class _AppDrawerDialogState extends State<AppDrawerDialog> {
           widget.onClose();
         },
         borderRadius: BorderRadius.circular(12),
-        hoverColor: const Color(0xFF2563EB).withOpacity(0.15),
+        hoverColor: const Color(0xFF2563EB).withValues(alpha: 0.15),
         child: Padding(
           padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
           child: Column(
